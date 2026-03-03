@@ -1,0 +1,131 @@
+===============================================================================
+STUDENT PERFORMANCE PREDICTION SYSTEM - VIDEO DEMONSTRATION GUIDE
+===============================================================================
+
+Your model is ALREADY TRAINED and ready to use!
+All files are in place:
+  ✓ models/decision_tree_model.pkl
+  ✓ models/model_metadata.pkl
+  ✓ 7 visualization figures in figures/
+  ✓ Test data and predictions
+
+===============================================================================
+COMMANDS FOR VIDEO DEMONSTRATION
+===============================================================================
+
+1. SHOW PROJECT STRUCTURE
+--------------------------
+cd "C:\Users\dl009\Downloads\AI Assignment"
+dir
+
+2. SHOW TRAINED MODEL FILES
+----------------------------
+dir models
+dir figures
+
+3. SHOW DATASET INFO
+--------------------
+type Data\student-mat.csv | more
+
+4. SHOW TEST DATA
+-----------------
+type test_students.csv
+
+5. SHOW EXISTING PREDICTIONS
+-----------------------------
+type test_students_predictions.csv
+
+6. OPEN VISUALIZATIONS (for video)
+----------------------------------
+Open these PNG files to show in your video:
+- figures\Figure_1_Data_Exploration.png
+- figures\Figure_3_Correlation_Matrix.png
+- figures\Figure_4_Actual_vs_Predicted.png
+- figures\Figure_6_Feature_Importance.png
+- figures\Figure_7_Decision_Tree_Structure.png
+
+===============================================================================
+MANUAL PREDICTION EXAMPLES (What to say in video)
+===============================================================================
+
+The model predicts final grades (G3) based on 4 features:
+- studytime: Weekly study time (1-4)
+- absences: Number of absences (0-93)
+- G1: First period grade (0-20)
+- G2: Second period grade (0-20)
+
+Example 1: High Performer
+  Input: studytime=4, absences=2, G1=18, G2=19
+  Predicted G3: ~19.0/20 (EXCELLENT)
+
+Example 2: Average Student
+  Input: studytime=2, absences=10, G1=10, G2=11
+  Predicted G3: ~11.0/20 (AVERAGE)
+
+Example 3: At-Risk Student
+  Input: studytime=1, absences=20, G1=5, G2=6
+  Predicted G3: ~6.0/20 (AT RISK)
+
+===============================================================================
+WHAT TO SHOW IN YOUR VIDEO
+===============================================================================
+
+1. Introduction (30 sec)
+   - Show project folder
+   - Explain the goal: Predict student final grades using Decision Tree
+
+2. Dataset Overview (30 sec)
+   - Show Data\student-mat.csv
+   - Mention: 395 students, 33 features
+   - Show Figure_1_Data_Exploration.png
+
+3. Model Training Results (1 min)
+   - Show Figure_3_Correlation_Matrix.png
+   - Show Figure_6_Feature_Importance.png (top 4 features)
+   - Show Figure_7_Decision_Tree_Structure.png
+   - Mention model performance metrics
+
+4. Model Predictions (1 min)
+   - Show Figure_4_Actual_vs_Predicted.png
+   - Show test_students.csv
+   - Show test_students_predictions.csv
+   - Explain the predictions
+
+5. Conclusion (30 sec)
+   - Summarize: Working Decision Tree model
+   - All deliverables complete
+   - Model ready for deployment
+
+===============================================================================
+KEY POINTS TO MENTION
+===============================================================================
+
+✓ Decision Tree Regressor model
+✓ Trained on 395 student records
+✓ 4 key features: studytime, absences, G1, G2
+✓ Predicts final grade (G3) on scale 0-20
+✓ Model includes:
+  - Data preprocessing and exploration
+  - Feature selection
+  - Hyperparameter tuning (GridSearchCV)
+  - Model evaluation
+  - 7 comprehensive visualizations
+✓ CLI tool for predictions (predict_cli.py)
+✓ Batch prediction capability
+
+===============================================================================
+TROUBLESHOOTING
+===============================================================================
+
+If you need to run the Python scripts:
+1. Open a NEW Command Prompt or PowerShell window
+2. Navigate to the project folder
+3. Run: python predict_cli.py
+   (This may take 30-60 seconds to load due to pandas)
+
+If scripts hang:
+- Your model is already trained, just show the existing files
+- Use the figures and CSV files for demonstration
+- Explain the functionality without running live
+
+===============================================================================

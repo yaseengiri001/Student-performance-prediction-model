@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(rm:*)",
+      "Bash(printf 1\\\\n3\\\\n5\\\\n14\\\\n15\\\\n5\\\\n:*)",
+      "Bash(gh:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git remote:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(MPLBACKEND=Agg python:*)",
+      "Bash(pkill:*)",
+      "Bash(export:*)"
+    ]
+  }
+}
